@@ -1,0 +1,102 @@
+2025-09-09 15:43:46,588 - INFO - 
+==================================================
+2025-09-09 15:43:46,588 - INFO - COMPREHENSIVE TOKENIZER EVALUATION
+2025-09-09 15:43:46,588 - INFO - ==================================================
+2025-09-09 15:43:46,588 - INFO - 
+--- ENGLISH EVALUATION ---
+2025-09-09 15:43:46,590 - INFO - 
+--- TELUGU EVALUATION ---
+2025-09-09 15:43:46,590 - INFO - 
+--- NEPALI EVALUATION ---
+2025-09-09 15:43:46,590 - INFO - 
+--- EVALUATION SUMMARY ---
+2025-09-09 15:43:46,590 - INFO - Total tests: 15
+2025-09-09 15:43:46,590 - INFO - Perfect roundtrips: 0 (0.0%)
+2025-09-09 15:43:46,590 - INFO - Average compression: 2.19 chars/token
+2025-09-09 15:43:46,591 - INFO - 
+--- SPECIAL TOKENS & EDGE CASES ---
+2025-09-09 15:52:45,431 - INFO - 
+==================================================
+2025-09-09 15:52:45,432 - INFO - COMPREHENSIVE TOKENIZER EVALUATION
+2025-09-09 15:52:45,432 - INFO - ==================================================
+2025-09-09 15:52:45,432 - INFO - 
+--- ENGLISH EVALUATION ---
+2025-09-09 15:52:45,434 - INFO - 
+--- TELUGU EVALUATION ---
+2025-09-09 15:52:45,434 - INFO - 
+--- NEPALI EVALUATION ---
+2025-09-09 15:52:45,434 - INFO - 
+--- EVALUATION SUMMARY ---
+2025-09-09 15:52:45,434 - INFO - Total tests: 15
+2025-09-09 15:52:45,434 - INFO - Perfect roundtrips: 0 (0.0%)
+2025-09-09 15:52:45,434 - INFO - Average compression: 2.19 chars/token
+2025-09-09 15:52:45,434 - INFO - 
+--- SPECIAL TOKENS & EDGE CASES ---
+2025-09-09 16:46:00,575 - INFO - 
+==================================================
+2025-09-09 16:46:00,576 - INFO - COMPREHENSIVE TOKENIZER EVALUATION
+2025-09-09 16:46:00,576 - INFO - ==================================================
+2025-09-09 16:46:00,576 - INFO - 
+--- ENGLISH EVALUATION ---
+2025-09-09 16:46:00,577 - INFO - 
+--- TELUGU EVALUATION ---
+2025-09-09 16:46:00,577 - INFO - 
+--- NEPALI EVALUATION ---
+2025-09-09 16:46:00,577 - INFO - 
+--- EVALUATION SUMMARY ---
+2025-09-09 16:46:00,577 - INFO - Total tests: 15
+2025-09-09 16:46:00,577 - INFO - Perfect roundtrips: 0 (0.0%)
+2025-09-09 16:46:00,577 - INFO - Average compression: 2.28 chars/token
+2025-09-09 16:46:00,577 - INFO - 
+--- SPECIAL TOKENS & EDGE CASES ---
+2025-09-09 17:07:48,048 - INFO - 
+==================================================
+2025-09-09 17:07:48,050 - INFO - COMPREHENSIVE TOKENIZER EVALUATION
+2025-09-09 17:07:48,050 - INFO - ==================================================
+2025-09-09 17:07:48,050 - INFO - 
+--- ENGLISH EVALUATION ---
+2025-09-09 17:07:48,050 - INFO - 
+--- TELUGU EVALUATION ---
+2025-09-09 17:07:48,050 - INFO - 
+--- NEPALI EVALUATION ---
+2025-09-09 17:07:48,051 - INFO - 
+--- EVALUATION SUMMARY ---
+2025-09-09 17:07:48,051 - INFO - Total tests: 15
+2025-09-09 17:07:48,051 - INFO - Perfect roundtrips: 0 (0.0%)
+2025-09-09 17:07:48,051 - INFO - Average compression: 2.28 chars/token
+2025-09-09 17:07:48,051 - INFO - 
+--- SPECIAL TOKENS & EDGE CASES ---
+2025-09-09 18:18:37,924 - INFO - 
+==================================================
+2025-09-09 18:18:37,924 - INFO - COMPREHENSIVE TOKENIZER EVALUATION
+2025-09-09 18:18:37,924 - INFO - ==================================================
+2025-09-09 18:18:37,924 - INFO - 
+--- ENGLISH EVALUATION ---
+2025-09-09 18:18:37,925 - INFO - 
+--- TELUGU EVALUATION ---
+2025-09-09 18:18:37,925 - INFO - 
+--- NEPALI EVALUATION ---
+2025-09-09 18:18:37,926 - INFO - 
+--- EVALUATION SUMMARY ---
+2025-09-09 18:18:37,926 - INFO - Total tests: 15
+2025-09-09 18:18:37,926 - INFO - Perfect roundtrips: 0 (0.0%)
+2025-09-09 18:18:37,926 - INFO - Average compression: 3.83 chars/token
+2025-09-09 18:18:37,926 - INFO - 
+--- SPECIAL TOKENS & EDGE CASES ---
+2025-09-19 18:54:11,608 - INFO - 
+==================================================
+2025-09-19 18:54:11,608 - INFO - COMPREHENSIVE TOKENIZER EVALUATION
+2025-09-19 18:54:11,608 - INFO - ==================================================
+2025-09-19 18:54:11,609 - INFO - 
+--- ENGLISH EVALUATION ---
+2025-09-19 18:54:11,610 - INFO - 
+--- TELUGU EVALUATION ---
+2025-09-19 18:54:11,610 - INFO - 
+--- NEPALI EVALUATION ---
+2025-09-19 18:54:11,611 - INFO - 
+--- EVALUATION SUMMARY ---
+2025-09-19 18:54:11,611 - INFO - Total tests: 15
+2025-09-19 18:54:11,611 - INFO - Perfect roundtrips: 0 (0.0%)
+2025-09-19 18:54:11,611 - INFO - Average compression: 3.74 chars/token
+2025-09-19 18:54:11,611 - INFO - 
+--- SPECIAL TOKENS & EDGE CASES ---

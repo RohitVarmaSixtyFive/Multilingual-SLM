@@ -1,0 +1,29 @@
+{
+  "vocab_size": 32000,
+  "model_type": "Unigram",
+  "special_tokens": [
+    "<unk>",
+    "<pad>",
+    "<s>",
+    "</s>",
+    "<en>",
+    "<te>",
+    "<ne>",
+    "<mask>"
+  ],
+  "languages": [
+    "english",
+    "telugu",
+    "nepali"
+  ],
+  "data_sampling": {
+    "strategy": "word_count",
+    "limits": {
+      "english": 300000000,
+      "telugu": 200000000,
+      "nepali": 200000000
+    }
+  },
+  "normalization": "NFD",
+  "pre_tokenizer": "Metaspace"
+}

@@ -1,0 +1,28 @@
+python3 count_words.py
+Counting words in deduplicated: 100%|███████████████████████████████████████████████████| 64440251/64440251 [01:04<00:00, 992539.13it/s]
+
+English Word Count Results
+========================================
+Total Lines         : 64,440,251
+Total Characters    : 8,581,407,229
+Total Words         : 1,428,663,042
+Avg Words/Line      : 22.17
+Avg Chars/Word      : 6.01
+Counting words in deduplicated: 100%|█████████████████████████████████████████████████████| 7546826/7546826 [00:24<00:00, 313392.47it/s]
+
+Telugu Word Count Results
+========================================
+Total Lines         : 7,546,826
+Total Characters    : 2,396,293,147
+Total Words         : 300,603,049
+Avg Words/Line      : 39.83
+Avg Chars/Word      : 7.97
+Counting words in deduplicated: 100%|█████████████████████████████████████████████████████| 2625419/2625419 [00:08<00:00, 296475.68it/s]
+
+ Nepali Word Count Results
+========================================
+Total Lines         : 2,625,419
+Total Characters    : 873,932,732
+Total Words         : 135,329,172
+Avg Words/Line      : 51.55
+Avg Chars/Word      : 6.46

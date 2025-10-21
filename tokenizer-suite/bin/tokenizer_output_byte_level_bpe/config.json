@@ -1,0 +1,30 @@
+{
+  "vocab_size": 32000,
+  "model_type": "ByteLevelBPE",
+  "special_tokens": [
+    "<unk>",
+    "<pad>",
+    "<s>",
+    "</s>",
+    "<en>",
+    "<te>",
+    "<ne>",
+    "<mask>"
+  ],
+  "languages": [
+    "english",
+    "telugu",
+    "nepali"
+  ],
+  "data_sampling": {
+    "strategy": "word_count",
+    "limits": {
+      "english": 100000000,
+      "telugu": 100000000,
+      "nepali": 100000000
+    }
+  },
+  "normalization": "None",
+  "pre_tokenizer": "ByteLevel",
+  "decoder": "ByteLevel"
+}

@@ -1,0 +1,21 @@
+{
+  "base_dir": "..",
+  "output_dir": "tokenizer_multilingual_bpe_v2",
+  "vocab_size": 40000,
+  "min_frequency": 2,
+  "data_files": {
+    "en": "datasets/english_datasets/deduplicated.txt",
+    "te": "datasets/telugu_datasets/deduplicated.txt",
+    "ne": "datasets/nepali_datasets/deduplicated.txt"
+  },
+  "sampling_weights": {
+    "en": 0.4,
+    "te": 0.3,
+    "ne": 0.3
+  },
+  "word_limits": {
+    "en": 100000000,
+    "te": 100000000,
+    "ne": 100000000
+  }
+}

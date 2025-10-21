@@ -1,0 +1,30 @@
+{
+  "vocab_size": 32000,
+  "model_type": "SimpleBPE",
+  "special_tokens": [
+    "<unk>",
+    "<pad>",
+    "<s>",
+    "</s>",
+    "<en>",
+    "<te>",
+    "<ne>",
+    "<mask>"
+  ],
+  "languages": [
+    "english",
+    "telugu",
+    "nepali"
+  ],
+  "data_sampling": {
+    "strategy": "word_count",
+    "limits": {
+      "english": 1000000,
+      "telugu": 1000000,
+      "nepali": 1000000
+    }
+  },
+  "normalization": "NFD",
+  "pre_tokenizer": "Whitespace",
+  "min_frequency": 2
+}

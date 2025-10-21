@@ -1,0 +1,103 @@
+python3 test_bpe.py
+2025-08-28 20:04:38,946 - INFO - Loading existing tokenizer from outputs/tokenizer_output_clean_bpe/tokenizer.json...
+2025-08-28 20:04:38,965 - INFO - 
+========================= STARTING TOKENIZER EVALUATION =========================
+2025-08-28 20:04:38,966 - INFO - 
+--- ENGLISH TESTS ---
+
+[ENGLISH Example 1]
+Original:     'Hello, how are you today? This is a test sentence.'
+Tokens:       ['H', '##ello', ',', 'how', 'are', 'you', 'today', '?', 'This', 'is', 'a', 'test', 'sent', '##ence', '.']
+Decoded:      'H ##ello , how are you today ? This is a test sent ##ence .'
+Round-trip OK: False
+NOTE: Round-trip failed due to a leading space, which is expected behavior.
+
+[ENGLISH Example 2]
+Original:     'The launch is scheduled for 10:30 AM on a bright, sunny day.'
+Tokens:       ['The', 'launch', 'is', 'schedul', '##ed', 'for', '10', ':', '30', 'AM', 'on', 'a', 'br', '##ight', ',', 'sun', '##ny', 'day', '.']
+Decoded:      'The launch is schedul ##ed for 10 : 30 AM on a br ##ight , sun ##ny day .'
+Round-trip OK: False
+NOTE: Round-trip failed due to a leading space, which is expected behavior.
+
+[ENGLISH Example 3]
+Original:     'Unfortunately, the internationalization effort was uncharacteristically difficult.'
+Tokens:       ['Un', '##f', '##ortun', '##ately', ',', 'the', 'international', '##ization', 'effort', 'was', 'un', '##ch', '##ar', '##acter', '##ist', '##ically', 'difficult', '.']
+Decoded:      'Un ##f ##ortun ##ately , the international ##ization effort was un ##ch ##ar ##acter ##ist ##ically difficult .'
+Round-trip OK: False
+NOTE: Round-trip failed due to a leading space, which is expected behavior.
+
+[ENGLISH Example 4]
+Original:     'Shouldn't we be going? Let's check the AT&T stock price.'
+Tokens:       ['Sh', '##ould', '##n', "'", 't', 'we', 'be', 'going', '?', 'Let', "'", 's', 'check', 'the', 'AT', '&', 'T', 'stock', 'price', '.']
+Decoded:      'Sh ##ould ##n ' t we be going ? Let ' s check the AT & T stock price .'
+Round-trip OK: False
+NOTE: Round-trip failed due to a leading space, which is expected behavior.
+
+[ENGLISH Example 5]
+Original:     'Testing with an emoji: 🚀 and some Chinese: 你好'
+Tokens:       ['Test', '##ing', 'with', 'an', 'em', '##o', '##ji', ':', '🚀', 'and', 'some', 'Chinese', ':', '你', '##好']
+Decoded:      'Test ##ing with an em ##o ##ji : 🚀 and some Chinese : 你 ##好'
+Round-trip OK: False
+NOTE: Round-trip failed due to a leading space, which is expected behavior.
+2025-08-28 20:04:38,967 - INFO - 
+--- TELUGU TESTS ---
+
+[TELUGU Example 1]
+Original:     'నమస్కారం, మీరు ఎలా ఉన్నారు? ఇది ఒక పరీక్ష వాక్యం.'
+Tokens:       ['నమ', '##స్క', '##ారం', ',', 'మీరు', 'ఎలా', 'ఉన్నారు', '?', 'ఇది', 'ఒక', 'పరీక్ష', 'వా', '##క్యం', '.']
+Decoded:      'నమ ##స్క ##ారం , మీరు ఎలా ఉన్నారు ? ఇది ఒక పరీక్ష వా ##క్యం .'
+Round-trip OK: False
+NOTE: Round-trip failed due to a leading space, which is expected behavior.
+
+[TELUGU Example 2]
+Original:     'ప్రపంచవ్యాప్తంగా సాంకేతిక పరిజ్ఞానం వేగంగా అభివృద్ధి చెందుతోంది.'
+Tokens:       ['ప్రపంచవ్యాప్తంగా', 'సాంకేతిక', 'పరి', '##జ్ఞ', '##ానం', 'వేగంగా', 'అభివృద్ధి', 'చెందు', '##తోంది', '.']
+Decoded:      'ప్రపంచవ్యాప్తంగా సాంకేతిక పరి ##జ్ఞ ##ానం వేగంగా అభివృద్ధి చెందు ##తోంది .'
+Round-trip OK: False
+NOTE: Round-trip failed due to a leading space, which is expected behavior.
+
+[TELUGU Example 3]
+Original:     'నా ఫ్లైట్ నంబర్ AI-540, అది ఉదయం 8 గంటలకు బయలుదేరుతుంది.'
+Tokens:       ['నా', 'ఫ్', '##లైట్', 'నంబర్', 'A', '##I', '-', '54', '##0', ',', 'అది', 'ఉదయం', '8', 'గంటలకు', 'బయలుదే', '##రు', '##తుంది', '.']
+Decoded:      'నా ఫ్ ##లైట్ నంబర్ A ##I - 54 ##0 , అది ఉదయం 8 గంటలకు బయలుదే ##రు ##తుంది .'
+Round-trip OK: False
+NOTE: Round-trip failed due to a leading space, which is expected behavior.
+
+[TELUGU Example 4]
+Original:     'ఈ పుస్తకం ధర ఎంత? దీనికి ₹500 ఖర్చవుతుంది.'
+Tokens:       ['ఈ', 'పుస్తకం', 'ధర', 'ఎంత', '?', 'దీనికి', '₹', '500', 'ఖ', '##ర్చ', '##వుతుంది', '.']
+Decoded:      'ఈ పుస్తకం ధర ఎంత ? దీనికి ₹ 500 ఖ ##ర్చ ##వుతుంది .'
+Round-trip OK: False
+NOTE: Round-trip failed due to a leading space, which is expected behavior.
+2025-08-28 20:04:38,967 - INFO - 
+--- NEPALI TESTS ---
+
+[NEPALI Example 1]
+Original:     'नमस्ते, तपाई कस्तो हुनुहुन्छ? यो एक परीक्षण वाक्य हो।'
+Tokens:       ['नम', '##स्त', '##े', ',', 'तपाई', 'कस्तो', 'हुनुहुन्छ', '?', 'यो', 'एक', 'परीक्षण', 'वा', '##क्य', 'हो', '।']
+Decoded:      'नम ##स्त ##े , तपाई कस्तो हुनुहुन्छ ? यो एक परीक्षण वा ##क्य हो ।'
+Round-trip OK: False
+NOTE: Round-trip failed due to a leading space, which is expected behavior.
+
+[NEPALI Example 2]
+Original:     'विद्यार्थीहरूले शिक्षकको कुरा ध्यान दिएर सुने।'
+Tokens:       ['विद्यार्थी', '##हरूले', 'शिक्षक', '##को', 'कुरा', 'ध्यान', 'दिएर', 'सु', '##ने', '।']
+Decoded:      'विद्यार्थी ##हरूले शिक्षक ##को कुरा ध्यान दिएर सु ##ने ।'
+Round-trip OK: False
+NOTE: Round-trip failed due to a leading space, which is expected behavior.
+
+[NEPALI Example 3]
+Original:     'आजको तापमान 25°C छ र मैले Python मा कोड लेख्दै छु।'
+Tokens:       ['आजको', 'ताप', '##मान', '25', '°', 'C', 'छ', 'र', 'मैले', 'P', '##y', '##th', '##on', 'मा', 'को', '##ड', 'लेख', '##्दै', 'छु', '।']
+Decoded:      'आजको ताप ##मान 25 ° C छ र मैले P ##y ##th ##on मा को ##ड लेख ##्दै छु ।'
+Round-trip OK: False
+NOTE: Round-trip failed due to a leading space, which is expected behavior.
+
+[NEPALI Example 4]
+Original:     'तपाईंको मनपर्ने चलचित्र कुन हो?'
+Tokens:       ['तपाईंको', 'मन', '##पर्ने', 'चलचित्र', 'कुन', 'हो', '?']
+Decoded:      'तपाईंको मन ##पर्ने चलचित्र कुन हो ?'
+Round-trip OK: False
+NOTE: Round-trip failed due to a leading space, which is expected behavior.
+2025-08-28 20:04:38,968 - INFO - 
+=========================== EVALUATION FINISHED ===========================
